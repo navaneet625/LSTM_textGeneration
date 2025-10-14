@@ -8,7 +8,7 @@
 | Split into train / validation                                              | e.g. first 90% train, last 10% val                  |
 | Sliding window → input-target pairs                                        | sequence chunking with offset of 1                  |
 | Wrap in Dataset / DataLoader                                               | batching, shuffling, etc.                           |
-| Define model: embedding + LSTM + linear                                    | as below                                            |
+| Define model: embedding + LSTM + linear                                    | as in notebook                                           |
 | Training loop: forward, compute loss, backward, clip grads, optimizer step |                                                     |
 | Detach hidden states between batches                                       | to avoid backprop through entire history            |
 | Evaluation on validation                                                   | no grad, detach hidden                              |
